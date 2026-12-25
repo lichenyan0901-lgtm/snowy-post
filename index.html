@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#0b172c"><title>圣诞夜的来信</title>
+<style id="waiting">
+body{margin:0;background:#0b172c;color:#ffedca}
+#gate{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 43%,#203857,transparent 58%);font:16px/1.8 Georgia,'Songti SC','STSong',serif;text-align:center}
+#gate svg{width:176px;filter:drop-shadow(0 12px 18px #0006);animation:drift 3s ease-in-out infinite}
+#gate small{font:bold 11px Georgia;letter-spacing:.26em;color:#f6cd85}
+#gate p{width:min(84vw,340px);margin:22px auto 15px;text-wrap:balance}
+#gate button{background:#8e2a20;border:1px solid #efbc71;padding:10px 26px;color:inherit;font:inherit;border-radius:5px}
+#gate .line{width:170px;height:2px;background:#ffffff25}
+#line{display:block;width:1%;height:100%;background:#ffd791;transition:width .4s}
+@keyframes drift{50%{transform:translateY(-6px) rotate(-2deg)}}
+@media(prefers-reduced-motion:reduce){#gate svg{animation:none}}
+</style></head><body>
+<div id="gate">
+<small>✦　CHRISTMAS POST　✦</small>
+<svg viewBox="0 0 180 146" aria-hidden="true">
+<g fill="#facc80"><path id="star" d="M42 20q1 9 7 10-6 1-7 10-1-9-7-10 6-1 7-10"/><use href="#star" x="102" y="8"/><circle cx="123" cy="17" r="2"/><circle cx="62" cy="41" r="1.5"/></g>
+<g transform="rotate(-6 90 90)"><rect x="28" y="54" width="124" height="76" rx="2" fill="#e8cda3"/>
+<path d="M28 130l62-45 62 45" fill="#fff1cf"/><path d="M28 54h124L90 102Z" fill="#fff7e4" stroke="#d7b688"/>
+<circle cx="90" cy="96" r="13" fill="#a23221" stroke="#df9c45" stroke-width="2"/><path d="M90 87q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9" fill="#ffdb8f"/></g></svg>
+<p id="status" role="status">正在打开圣诞来信…</p><div class="line"><i id="line"></i></div><button id="retry" hidden>重新打开</button>
+<noscript><style>#status,.line{display:none}</style><p>请用 Safari 或浏览器打开完整链接，并启用 JavaScript。</p></noscript></div>
+<script src="./open.js"></script></body></html>
